@@ -1,0 +1,14 @@
+{
+  "concept": "Greenwashing",
+  "points": ["G", "R", "E", "E", "N"],
+  "explanation": "Greenwashing is when a company pretends to be good for the planet just to look nice, while it actually keeps doing harm. Imagine a drink sold in a plastic bottle with a big green leaf and the words 'eco-friendly' printed on it, so you feel great buying it, even though the bottle still becomes trash. The picture is green, but the real story is not.",
+  "award": {
+    "title": "Greenwash Detective",
+    "description": "You saw through the fake eco-friendly packaging.",
+    "icon": "🔍"
+  },
+  "links": [
+    { "label": "UN: Greenwashing explained", "url": "https://www.un.org/en/climatechange/science/climate-issues/greenwashing" },
+    { "label": "Investopedia: What is greenwashing?", "url": "https://www.investopedia.com/terms/g/greenwashing.asp" }
+  ]
+}

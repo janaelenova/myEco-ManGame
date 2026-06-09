@@ -1,0 +1,14 @@
+{
+  "concept": "Sustainability",
+  "points": ["S", "U", "S", "T", "A", "I", "N", "A", "B", "I", "L", "I", "T", "Y"],
+  "explanation": "Being sustainable means using things in a way that does not run out, so kids in the future still have what they need. Picture an apple tree: if you only pick some apples and let the tree keep growing, you can come back every year. But if you chop the whole tree down today for one big basket, there is nothing left for tomorrow. Sustainability is choosing the way that lasts.",
+  "award": {
+    "title": "Sustainability Champion",
+    "description": "You championed real, long-term environmental thinking.",
+    "icon": "🌱"
+  },
+  "links": [
+    { "label": "UN: What is sustainability?", "url": "https://www.un.org/en/academic-impact/sustainability" },
+    { "label": "National Geographic: Sustainability", "url": "https://education.nationalgeographic.org/resource/sustainability/" }
+  ]
+}

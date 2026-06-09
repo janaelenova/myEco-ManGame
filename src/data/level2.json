@@ -1,0 +1,14 @@
+{
+  "concept": "Carbon Offsetting",
+  "points": ["O", "F", "F", "S", "E", "T", "T", "I", "N", "G"],
+  "explanation": "A carbon offset is like saying 'I made a mess over here, so I'll help clean up a mess over there.' When a factory puts smoke into the air, it can pay for trees to be planted somewhere else to soak that carbon back up. It can help a little, but it works best only when companies also make far less smoke in the first place, instead of just paying to look clean.",
+  "award": {
+    "title": "Offset Skeptic",
+    "description": "You questioned the numbers behind carbon neutrality claims.",
+    "icon": "⚖️"
+  },
+  "links": [
+    { "label": "National Geographic: Carbon offsets", "url": "https://education.nationalgeographic.org/resource/carbon-offset/" },
+    { "label": "EPA: Offsets and RECs", "url": "https://www.epa.gov/green-power-markets/offsets-and-recs-whats-difference" }
+  ]
+}
